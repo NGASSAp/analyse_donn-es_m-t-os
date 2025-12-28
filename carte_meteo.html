@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d8442487ebb11f1918302173d5bda28f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d8442487ebb11f1918302173d5bda28f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d8442487ebb11f1918302173d5bda28f = L.map(
+                "map_d8442487ebb11f1918302173d5bda28f",
+                {
+                    center: [20.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_44fa0da6f8c13647c307c8c443a874c8 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_83df11515931e877fe37029216afb46d = L.circleMarker(
+                [35.084492, -106.651138],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_3eec4979b3a81068e21733862772283f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_60d50a0de780bf1f70d59ca22c075a77 = $(`<div id="html_60d50a0de780bf1f70d59ca22c075a77" style="width: 100.0%; height: 100.0%;">Albuquerque: 12.5°C</div>`)[0];
+                popup_3eec4979b3a81068e21733862772283f.setContent(html_60d50a0de780bf1f70d59ca22c075a77);
+            
+        
+
+        circle_marker_83df11515931e877fe37029216afb46d.bindPopup(popup_3eec4979b3a81068e21733862772283f)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_85d333c47125d9f809c3b36074bd36e7 = L.circleMarker(
+                [33.749001, -84.387978],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_485f64abb4554b4471e8d6dcd5c8aff7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_419e413b9fe8ed6778941b0de6dc679c = $(`<div id="html_419e413b9fe8ed6778941b0de6dc679c" style="width: 100.0%; height: 100.0%;">Atlanta: 16.6°C</div>`)[0];
+                popup_485f64abb4554b4471e8d6dcd5c8aff7.setContent(html_419e413b9fe8ed6778941b0de6dc679c);
+            
+        
+
+        circle_marker_85d333c47125d9f809c3b36074bd36e7.bindPopup(popup_485f64abb4554b4471e8d6dcd5c8aff7)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_c7f6633f4b5031a2948c8c59d56a13bb = L.circleMarker(
+                [31.25181, 34.791302],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_f108bbf433561fcd7f12c32c0dc47039 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af2b720dddaf80e7eb7ffc616b98dedc = $(`<div id="html_af2b720dddaf80e7eb7ffc616b98dedc" style="width: 100.0%; height: 100.0%;">Beersheba: 18.3°C</div>`)[0];
+                popup_f108bbf433561fcd7f12c32c0dc47039.setContent(html_af2b720dddaf80e7eb7ffc616b98dedc);
+            
+        
+
+        circle_marker_c7f6633f4b5031a2948c8c59d56a13bb.bindPopup(popup_f108bbf433561fcd7f12c32c0dc47039)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_435f5831dca69a1d110a5f3a0abb5961 = L.circleMarker(
+                [42.358429, -71.059769],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_89d2a732faf64f9f32bff7fac2e0bbce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5bc62bf13be19a7d3c143343c60cbaae = $(`<div id="html_5bc62bf13be19a7d3c143343c60cbaae" style="width: 100.0%; height: 100.0%;">Boston: 10.6°C</div>`)[0];
+                popup_89d2a732faf64f9f32bff7fac2e0bbce.setContent(html_5bc62bf13be19a7d3c143343c60cbaae);
+            
+        
+
+        circle_marker_435f5831dca69a1d110a5f3a0abb5961.bindPopup(popup_89d2a732faf64f9f32bff7fac2e0bbce)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_7ab612fe253b08ae54f68b973360fe17 = L.circleMarker(
+                [35.227089, -80.843132],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_64e30c6d8c0d327f545c1d71d8510496 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d108d9ab89668e9c0bc292747b962c5 = $(`<div id="html_0d108d9ab89668e9c0bc292747b962c5" style="width: 100.0%; height: 100.0%;">Charlotte: 15.7°C</div>`)[0];
+                popup_64e30c6d8c0d327f545c1d71d8510496.setContent(html_0d108d9ab89668e9c0bc292747b962c5);
+            
+        
+
+        circle_marker_7ab612fe253b08ae54f68b973360fe17.bindPopup(popup_64e30c6d8c0d327f545c1d71d8510496)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_5fa715d591e6ede26729ab0c306bb62f = L.circleMarker(
+                [41.850029, -87.650047],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_d5766c1c4893843dfe195431fc204337 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89037c19ba99f1907a0b036e34cda2ad = $(`<div id="html_89037c19ba99f1907a0b036e34cda2ad" style="width: 100.0%; height: 100.0%;">Chicago: 10.2°C</div>`)[0];
+                popup_d5766c1c4893843dfe195431fc204337.setContent(html_89037c19ba99f1907a0b036e34cda2ad);
+            
+        
+
+        circle_marker_5fa715d591e6ede26729ab0c306bb62f.bindPopup(popup_d5766c1c4893843dfe195431fc204337)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_fa8b7c34703a88697da2b20b480e57a1 = L.circleMarker(
+                [32.783058, -96.806671],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_f419f598a2535f458fbcc6de69476989 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_906ab3a4d98352c67448d24691a81344 = $(`<div id="html_906ab3a4d98352c67448d24691a81344" style="width: 100.0%; height: 100.0%;">Dallas: 19.2°C</div>`)[0];
+                popup_f419f598a2535f458fbcc6de69476989.setContent(html_906ab3a4d98352c67448d24691a81344);
+            
+        
+
+        circle_marker_fa8b7c34703a88697da2b20b480e57a1.bindPopup(popup_f419f598a2535f458fbcc6de69476989)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_441c947e32baeb269e4d0345d049a6d4 = L.circleMarker(
+                [39.739151, -104.984703],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_e40d3c89fecc7cf2d95b6170a3f8742e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_119af02811ccd1e501e35e4046261889 = $(`<div id="html_119af02811ccd1e501e35e4046261889" style="width: 100.0%; height: 100.0%;">Denver: 9.7°C</div>`)[0];
+                popup_e40d3c89fecc7cf2d95b6170a3f8742e.setContent(html_119af02811ccd1e501e35e4046261889);
+            
+        
+
+        circle_marker_441c947e32baeb269e4d0345d049a6d4.bindPopup(popup_e40d3c89fecc7cf2d95b6170a3f8742e)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_621d3280fe17aaeb2c1901654f48f047 = L.circleMarker(
+                [42.331429, -83.045753],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_fb0c5b28f3cadd050976f1aca78c072f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f2522a6ee6c196a444b49a14a949f2b = $(`<div id="html_0f2522a6ee6c196a444b49a14a949f2b" style="width: 100.0%; height: 100.0%;">Detroit: 9.8°C</div>`)[0];
+                popup_fb0c5b28f3cadd050976f1aca78c072f.setContent(html_0f2522a6ee6c196a444b49a14a949f2b);
+            
+        
+
+        circle_marker_621d3280fe17aaeb2c1901654f48f047.bindPopup(popup_fb0c5b28f3cadd050976f1aca78c072f)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_7be7d18ea9443661bd8d912224edd669 = L.circleMarker(
+                [29.55805, 34.948212],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_2ba8618cada402831a56215047c432c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_072f0da699eb3d800104fd7b6829d59c = $(`<div id="html_072f0da699eb3d800104fd7b6829d59c" style="width: 100.0%; height: 100.0%;">Eilat: 23.3°C</div>`)[0];
+                popup_2ba8618cada402831a56215047c432c7.setContent(html_072f0da699eb3d800104fd7b6829d59c);
+            
+        
+
+        circle_marker_7be7d18ea9443661bd8d912224edd669.bindPopup(popup_2ba8618cada402831a56215047c432c7)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_adc8a12435c3b453ac65d1c7fce89ec7 = L.circleMarker(
+                [32.815559, 34.98917],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_26709765fff28e997b4e5dac1b95578b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_416cb9f8710c7e891d9968ca9f91e413 = $(`<div id="html_416cb9f8710c7e891d9968ca9f91e413" style="width: 100.0%; height: 100.0%;">Haifa: 22.2°C</div>`)[0];
+                popup_26709765fff28e997b4e5dac1b95578b.setContent(html_416cb9f8710c7e891d9968ca9f91e413);
+            
+        
+
+        circle_marker_adc8a12435c3b453ac65d1c7fce89ec7.bindPopup(popup_26709765fff28e997b4e5dac1b95578b)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_11a2c2a620df6939997451b49b494e10 = L.circleMarker(
+                [29.763281, -95.363274],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_9f962a23ae57b70abfbf2921ae1c3b7f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76012d7cc7aba3a36cc29ea098b0d996 = $(`<div id="html_76012d7cc7aba3a36cc29ea098b0d996" style="width: 100.0%; height: 100.0%;">Houston: 21.1°C</div>`)[0];
+                popup_9f962a23ae57b70abfbf2921ae1c3b7f.setContent(html_76012d7cc7aba3a36cc29ea098b0d996);
+            
+        
+
+        circle_marker_11a2c2a620df6939997451b49b494e10.bindPopup(popup_9f962a23ae57b70abfbf2921ae1c3b7f)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_4da8fa5c88da06ce8e432ce1444bbb27 = L.circleMarker(
+                [39.768379, -86.158043],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_5af306835bebfe1103f14edc6a75e09c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31b21d16a94f577ae54418ddcf968e9a = $(`<div id="html_31b21d16a94f577ae54418ddcf968e9a" style="width: 100.0%; height: 100.0%;">Indianapolis: 11.6°C</div>`)[0];
+                popup_5af306835bebfe1103f14edc6a75e09c.setContent(html_31b21d16a94f577ae54418ddcf968e9a);
+            
+        
+
+        circle_marker_4da8fa5c88da06ce8e432ce1444bbb27.bindPopup(popup_5af306835bebfe1103f14edc6a75e09c)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_4ceab1690cd84aba76f8a48cff04f800 = L.circleMarker(
+                [30.33218, -81.655647],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_96751ae8ba35d0ded94f2e6f1393974f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f33f25f67d31fcf68d66b78ff5b90cf4 = $(`<div id="html_f33f25f67d31fcf68d66b78ff5b90cf4" style="width: 100.0%; height: 100.0%;">Jacksonville: 21.2°C</div>`)[0];
+                popup_96751ae8ba35d0ded94f2e6f1393974f.setContent(html_f33f25f67d31fcf68d66b78ff5b90cf4);
+            
+        
+
+        circle_marker_4ceab1690cd84aba76f8a48cff04f800.bindPopup(popup_96751ae8ba35d0ded94f2e6f1393974f)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_1d6ea354a216c2a407508ccef4476794 = L.circleMarker(
+                [31.769039, 35.216331],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_55da5ba58257eabb479692265dac488b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_99e898f59de6e0f5f732fb3be4790c12 = $(`<div id="html_99e898f59de6e0f5f732fb3be4790c12" style="width: 100.0%; height: 100.0%;">Jerusalem: 20.1°C</div>`)[0];
+                popup_55da5ba58257eabb479692265dac488b.setContent(html_99e898f59de6e0f5f732fb3be4790c12);
+            
+        
+
+        circle_marker_1d6ea354a216c2a407508ccef4476794.bindPopup(popup_55da5ba58257eabb479692265dac488b)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_50f3539f678a280a14f10e5416cd2b10 = L.circleMarker(
+                [25.774269, -80.193657],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_a10ca3fbcf507fe57354447b028cd1ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c76a5cec6a569548c30680d2396597b5 = $(`<div id="html_c76a5cec6a569548c30680d2396597b5" style="width: 100.0%; height: 100.0%;">Miami: 25.0°C</div>`)[0];
+                popup_a10ca3fbcf507fe57354447b028cd1ff.setContent(html_c76a5cec6a569548c30680d2396597b5);
+            
+        
+
+        circle_marker_50f3539f678a280a14f10e5416cd2b10.bindPopup(popup_a10ca3fbcf507fe57354447b028cd1ff)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_9943cd260a31d567221dab1ace272776 = L.circleMarker(
+                [44.979969, -93.26384],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_beaaf4a606dbc107c0d927a7adc7cbf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_461d97c85feb73cae696749004717438 = $(`<div id="html_461d97c85feb73cae696749004717438" style="width: 100.0%; height: 100.0%;">Minneapolis: 7.5°C</div>`)[0];
+                popup_beaaf4a606dbc107c0d927a7adc7cbf5.setContent(html_461d97c85feb73cae696749004717438);
+            
+        
+
+        circle_marker_9943cd260a31d567221dab1ace272776.bindPopup(popup_beaaf4a606dbc107c0d927a7adc7cbf5)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_45048a81447a8dd404e248d4aad2a414 = L.circleMarker(
+                [45.508839, -73.587807],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_c9decc2b561cb40e52de1c139ba220f7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e730e8dd4674bcd22a26e430adef7d6e = $(`<div id="html_e730e8dd4674bcd22a26e430adef7d6e" style="width: 100.0%; height: 100.0%;">Montreal: 7.2°C</div>`)[0];
+                popup_c9decc2b561cb40e52de1c139ba220f7.setContent(html_e730e8dd4674bcd22a26e430adef7d6e);
+            
+        
+
+        circle_marker_45048a81447a8dd404e248d4aad2a414.bindPopup(popup_c9decc2b561cb40e52de1c139ba220f7)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_651e760d7c72e3b066b6d4a97178c7af = L.circleMarker(
+                [33.005859, 35.09409],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_bc760747347755cfb56885d10242bbec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d13e23af2c64d7f387ee66f620c1bfe = $(`<div id="html_1d13e23af2c64d7f387ee66f620c1bfe" style="width: 100.0%; height: 100.0%;">Nahariyya: 21.0°C</div>`)[0];
+                popup_bc760747347755cfb56885d10242bbec.setContent(html_1d13e23af2c64d7f387ee66f620c1bfe);
+            
+        
+
+        circle_marker_651e760d7c72e3b066b6d4a97178c7af.bindPopup(popup_bc760747347755cfb56885d10242bbec)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_94509c97371757083129fb38bb9bbdb4 = L.circleMarker(
+                [36.16589, -86.784439],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_ff5557fa4c84e122c15c449e6d9cfe84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_807fd67f903cb7609b331a4aae9cda58 = $(`<div id="html_807fd67f903cb7609b331a4aae9cda58" style="width: 100.0%; height: 100.0%;">Nashville: 15.4°C</div>`)[0];
+                popup_ff5557fa4c84e122c15c449e6d9cfe84.setContent(html_807fd67f903cb7609b331a4aae9cda58);
+            
+        
+
+        circle_marker_94509c97371757083129fb38bb9bbdb4.bindPopup(popup_ff5557fa4c84e122c15c449e6d9cfe84)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_5ead4e368ba951474eed4c32756c16bb = L.circleMarker(
+                [39.952339, -75.163788],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_699f6ebe258a01af37e2a3095af944e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f558fd118885397f0a49c542d391b537 = $(`<div id="html_f558fd118885397f0a49c542d391b537" style="width: 100.0%; height: 100.0%;">Philadelphia: 12.2°C</div>`)[0];
+                popup_699f6ebe258a01af37e2a3095af944e3.setContent(html_f558fd118885397f0a49c542d391b537);
+            
+        
+
+        circle_marker_5ead4e368ba951474eed4c32756c16bb.bindPopup(popup_699f6ebe258a01af37e2a3095af944e3)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_0a5967d8f9ababc3b98bec1b31fa6bce = L.circleMarker(
+                [33.44838, -112.074043],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_ce86eae5565e8f5e27ce751a6bb17054 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb5ced4e735741854376a793660a4171 = $(`<div id="html_bb5ced4e735741854376a793660a4171" style="width: 100.0%; height: 100.0%;">Phoenix: 22.3°C</div>`)[0];
+                popup_ce86eae5565e8f5e27ce751a6bb17054.setContent(html_bb5ced4e735741854376a793660a4171);
+            
+        
+
+        circle_marker_0a5967d8f9ababc3b98bec1b31fa6bce.bindPopup(popup_ce86eae5565e8f5e27ce751a6bb17054)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_6f6f2803c43cf4a01b0b2176ac135a9d = L.circleMarker(
+                [40.44062, -79.995888],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_c59f20b3f7843597caef46d3661cd7ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3adf29975a927730df452541464d47bc = $(`<div id="html_3adf29975a927730df452541464d47bc" style="width: 100.0%; height: 100.0%;">Pittsburgh: 10.9°C</div>`)[0];
+                popup_c59f20b3f7843597caef46d3661cd7ce.setContent(html_3adf29975a927730df452541464d47bc);
+            
+        
+
+        circle_marker_6f6f2803c43cf4a01b0b2176ac135a9d.bindPopup(popup_c59f20b3f7843597caef46d3661cd7ce)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_9fccf3464c1ab139f16d570430a87db5 = L.circleMarker(
+                [45.523449, -122.676208],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_3eb962f4f9d52b5370d6f0da63f75050 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b27c6b2ef6ecc498ce0e77120ee0cbbd = $(`<div id="html_b27c6b2ef6ecc498ce0e77120ee0cbbd" style="width: 100.0%; height: 100.0%;">Portland: 11.8°C</div>`)[0];
+                popup_3eb962f4f9d52b5370d6f0da63f75050.setContent(html_b27c6b2ef6ecc498ce0e77120ee0cbbd);
+            
+        
+
+        circle_marker_9fccf3464c1ab139f16d570430a87db5.bindPopup(popup_3eb962f4f9d52b5370d6f0da63f75050)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_d9fc47e9f786d502935e7972b682d280 = L.circleMarker(
+                [47.606209, -122.332069],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_08ab3d62157a75cda4ff483713fd8217 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a556f30e1e7998c5b80c27ce1f0ffbee = $(`<div id="html_a556f30e1e7998c5b80c27ce1f0ffbee" style="width: 100.0%; height: 100.0%;">Seattle: 11.3°C</div>`)[0];
+                popup_08ab3d62157a75cda4ff483713fd8217.setContent(html_a556f30e1e7998c5b80c27ce1f0ffbee);
+            
+        
+
+        circle_marker_d9fc47e9f786d502935e7972b682d280.bindPopup(popup_08ab3d62157a75cda4ff483713fd8217)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_aeaf02e66a0c12c4ebc8f38843844b7a = L.circleMarker(
+                [43.700111, -79.416298],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_b46ad85c44497b7c561daea389eb7da6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9904d68c6a3c0751544ded0ff2be460e = $(`<div id="html_9904d68c6a3c0751544ded0ff2be460e" style="width: 100.0%; height: 100.0%;">Toronto: 8.8°C</div>`)[0];
+                popup_b46ad85c44497b7c561daea389eb7da6.setContent(html_9904d68c6a3c0751544ded0ff2be460e);
+            
+        
+
+        circle_marker_aeaf02e66a0c12c4ebc8f38843844b7a.bindPopup(popup_b46ad85c44497b7c561daea389eb7da6)
+        ;
+
+        
+    
+    
+            tile_layer_44fa0da6f8c13647c307c8c443a874c8.addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+            var circle_marker_587dd87cf4d4d33901a6e365f1006d49 = L.circleMarker(
+                [49.24966, -123.119339],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d8442487ebb11f1918302173d5bda28f);
+        
+    
+        var popup_48ffd5c9c56a6dfcdb07339ad059de39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3255989dd5231ee1eb6b4e83e13b3d99 = $(`<div id="html_3255989dd5231ee1eb6b4e83e13b3d99" style="width: 100.0%; height: 100.0%;">Vancouver: 10.8°C</div>`)[0];
+                popup_48ffd5c9c56a6dfcdb07339ad059de39.setContent(html_3255989dd5231ee1eb6b4e83e13b3d99);
+            
+        
+
+        circle_marker_587dd87cf4d4d33901a6e365f1006d49.bindPopup(popup_48ffd5c9c56a6dfcdb07339ad059de39)
+        ;
+
+        
+    
+</script>
+</html>
